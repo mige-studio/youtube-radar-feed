@@ -1,53 +1,53 @@
 {
- "ran_at": "2026-11-30T08:30:26+08:00",
+ "ran_at": "2026-12-01T08:30:20+08:00",
  "proxy": "http://127.0.0.1:12334",
  "channels": [
   {
    "name": "Training Data · Sequoia Capital",
-   "status": "completed",
-   "read": 3
+   "status": "failed",
+   "message": "ERROR: [youtube:tab] PLOhHNjZItNnMm5tdW61JpnyxeYH5NDDx8: Unable to download API page: ('Unable to connect to proxy', NewConnectionError(\"HTTPSConnecti"
   },
   {
    "name": "Latent Space",
-   "status": "completed",
-   "read": 3
+   "status": "failed",
+   "message": "ERROR: [youtube:tab] @LatentSpacePod/videos: Unable to download API page: ('Unable to connect to proxy', NewConnectionError(\"HTTPSConnection(host='127"
   },
   {
    "name": "Y Combinator",
-   "status": "completed",
-   "read": 3
+   "status": "failed",
+   "message": "ERROR: [youtube:tab] @ycombinator/videos: Unable to download API page: ('Unable to connect to proxy', NewConnectionError(\"HTTPSConnection(host='127.0."
   },
   {
    "name": "a16z",
-   "status": "completed",
-   "read": 3
+   "status": "failed",
+   "message": "ERROR: [youtube:tab] @a16z/videos: Unable to download API page: ('Unable to connect to proxy', NewConnectionError(\"HTTPSConnection(host='127.0.0.1', p"
   },
   {
    "name": "Redpoint AI",
-   "status": "completed",
-   "read": 3
+   "status": "failed",
+   "message": "ERROR: [youtube:tab] @RedpointAI/videos: Unable to download API page: ('Unable to connect to proxy', NewConnectionError(\"HTTPSConnection(host='127.0.0"
   },
   {
    "name": "Every",
-   "status": "completed",
-   "read": 3
+   "status": "failed",
+   "message": "ERROR: [youtube:tab] @EveryInc/videos: Unable to download API page: ('Unable to connect to proxy', NewConnectionError(\"HTTPSConnection(host='127.0.0.1"
   },
   {
    "name": "Data Driven NYC",
    "status": "failed",
-   "message": "ERROR: [youtube:tab] @DataDrivenNYC/videos: Unable to download API page: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)"
+   "message": "ERROR: [youtube:tab] @DataDrivenNYC/videos: Unable to download API page: ('Unable to connect to proxy', NewConnectionError(\"HTTPSConnection(host='127."
   },
   {
    "name": "No Priors",
-   "status": "completed",
-   "read": 3
+   "status": "failed",
+   "message": "ERROR: [youtube:tab] @NoPriorsPodcast/videos: Unable to download API page: ('Unable to connect to proxy', NewConnectionError(\"HTTPSConnection(host='12"
   },
   {
    "name": "Dwarkesh Patel",
-   "status": "completed",
-   "read": 3
+   "status": "failed",
+   "message": "ERROR: [youtube:tab] @DwarkeshPatel/videos: Unable to download API page: ('Unable to connect to proxy', NewConnectionError(\"HTTPSConnection(host='127."
   }
  ],
- "total_items": 24,
- "failed": 1
+ "total_items": 0,
+ "failed": 9
 }
